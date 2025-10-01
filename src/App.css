@@ -1,0 +1,100 @@
+/* Container */
+.bill-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  min-height: 100vh;
+}
+
+/* Form Styling */
+.bill-form {
+  background: #ffffff;
+  padding: 25px 30px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.3s ease;
+}
+
+.bill-form:hover {
+  transform: translateY(-3px);
+}
+
+.bill-form h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #1e3a8a;
+}
+
+/* Inputs & Button */
+.bill-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.bill-form input:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+.bill-form button {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.bill-form button:hover {
+  background: #1e40af;
+  transform: scale(1.03);
+}
+
+/* Category List & Bill Details Cards */
+.category-list, .bill-details {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  width: 320px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.category-list:hover, .bill-details:hover {
+  transform: translateY(-2px);
+}
+
+.category-list h3, .bill-details h3 {
+  margin-bottom: 12px;
+  color: #1e3a8a;
+}
+
+/* Text Styling */
+.category-list p, .bill-details p {
+  margin: 6px 0;
+  color: #1f2937;
+  font-size: 15px;
+}
+
+/* Responsive */
+@media (max-width: 360px) {
+  .bill-form, .category-list, .bill-details {
+    width: 90%;
+    padding: 15px;
+  }
+}
